@@ -6,10 +6,18 @@ The clean `main` version accepts a normal customer email and confirms a checkout
 
 ## Run Locally
 
+With Docker (the image runs `npm ci` and `npm run build` itself):
+
 ```bash
-npm install
-npm run build
 docker compose up --build
+```
+
+Without Docker:
+
+```bash
+npm ci
+npm run build
+npm run preview -- --host 0.0.0.0 --port 4173
 ```
 
 Open http://localhost:4173.
